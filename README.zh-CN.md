@@ -12,4 +12,4 @@
 
 Razer Gold PIN 检查不会消耗 PIN，每个 PIN 5 个请求。充进自己的钱包时不保存密码。不要把 Ludo 金币卡密发到钻石检查，它可能被消耗。
 
-搜索：freefire redeem、free fire checker、自由之火充值、pubg uc redeem、绝地求生 UC、razer gold redeem、razer gold checker、雷蛇金、itunes checker、apple checker、iTunes 查卡、yalla ludo、jawaker、ZadTopBot。
+搜索：freefire redeem、free fire checker、自由之火充值、pubg uc redeem、绝地求生 UC、razer gold redeem、razer gold checker、雷蛇金、itunes checker、apple checker、iTunes 查卡、yalla ludo、jawaker、pubg activator、pubg uc activator、uc activator、midasbuy uc redeem、pubg redeem code、pubg code checker、pubg uc checker、pubg top up、pubg topup、uc top up、pubg recharge、free fire top up、free fire diamonds、game top up api、gift card checker、reseller api、bulk redeem、ZadTopBot。

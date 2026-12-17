@@ -12,4 +12,4 @@
 
 Проверка PIN Razer Gold его не тратит: 5 запросов за PIN. Пополнение своего кошелька не сохраняет пароль. Код золота Ludo нельзя отправлять в проверку алмазов: он может быть потрачен.
 
-Поиск: freefire redeem, free fire checker, фри фаер, pubg uc redeem, пабг юс, razer gold redeem, razer gold checker, itunes checker, apple checker, проверка itunes, yalla ludo, jawaker, ZadTopBot.
+Поиск: freefire redeem, free fire checker, фри фаер, pubg uc redeem, пабг юс, razer gold redeem, razer gold checker, itunes checker, apple checker, проверка itunes, yalla ludo, jawaker, pubg activator, pubg uc activator, uc activator, midasbuy uc redeem, pubg redeem code, pubg code checker, pubg uc checker, pubg top up, pubg topup, uc top up, pubg recharge, free fire top up, free fire diamonds, game top up api, gift card checker, reseller api, bulk redeem, ZadTopBot.

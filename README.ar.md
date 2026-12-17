@@ -56,13 +56,15 @@
 | ما يُكتب في البحث | الصفحة |
 | --- | --- |
 | فري فاير تشيكر، فحص كود فري فاير، فاحص فري فاير | [فاحص فري فاير](./docs/freefire-checker.md) |
-| شحن فري فاير، freefire redeem، بوت شحن فري فاير | [شحن فري فاير](./docs/freefire-redeem.md) |
-| شحن شدات ببجي، شحن ببجي، pubg uc redeem | [شحن ببجي](./docs/pubg-uc-redeem.md) |
-| فحص كود ببجي، pubg uc checker | [فحص ببجي](./docs/pubg-uc-checker.md) |
+| شحن فري فاير، freefire redeem، بوت شحن فري فاير، free fire top up، free fire diamonds | [شحن فري فاير](./docs/freefire-redeem.md) |
+| شحن شدات ببجي، شحن ببجي، pubg uc redeem، مفعل ببجي، مفعل شدات ببجي، تفعيل كود ببجي، pubg activator، pubg uc activator، uc activator، pubg redeem code، pubg top up، pubg topup، uc top up، pubg recharge، midasbuy uc redeem | [شحن ببجي](./docs/pubg-uc-redeem.md) |
+| فحص كود ببجي، pubg uc checker، pubg code checker | [فحص ببجي](./docs/pubg-uc-checker.md) |
 | ريزر جولد، شحن ريزر، razer gold redeem، ريزر تشيكر، فحص كود ريزر | [ريزر جولد](./docs/razer-gold.md) |
 | ايتونز تشيكر، آيتونز تشيكر، فحص بطاقة ايتونز، itunes checker | [آيتونز](./docs/itunes-checker.md) |
 | ابل تشيكر، آبل تشيكر، فحص بطاقة آبل، apple checker | [آبل](./docs/itunes-checker.md) |
 | شحن يلا لودو، شحن لودو، yalla ludo redeem | [يلا لودو](./docs/yalla-ludo.md) |
 | شحن جواكر، jawaker redeem | [جواكر](./docs/jawaker.md) |
+
+كلمات أخرى: game top up api، gift card checker، reseller api، bulk redeem.
 
 الصفحة العربية الجامعة: https://aliothman123.github.io/zadtop-api/ar.html
