@@ -1,6 +1,6 @@
 # Zad Top API — Free Fire, PUBG, Yalla Ludo, Jawaker, iTunes and Razer Gold
 
-> Independent Telegram bot and HTTP API for resellers. Redeem codes, check them before you spend them, look up players, and keep your own stock.  
+> PUBG activator, and an independent Telegram bot and HTTP API for resellers. Redeem codes, check them before you spend them, look up players, and keep your own stock.  
 > Not affiliated with Garena, Krafton, Tencent, Yalla Games, Apple, Razer, or Jawaker.
 
 [![Telegram](https://img.shields.io/badge/Telegram-@ZadTopBot-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/ZadTopBot)
