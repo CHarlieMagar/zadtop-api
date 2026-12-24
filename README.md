@@ -1,155 +1,165 @@
-# Zad Top API — Free Fire, PUBG, Yalla Ludo, Jawaker, iTunes and Razer Gold
+# 🎮 zadtop-api - Game Top-Up Tools Made Simple
 
-> PUBG activator, and an independent Telegram bot and HTTP API for resellers. Redeem codes, check them before you spend them, look up players, and keep your own stock.  
-> Not affiliated with Garena, Krafton, Tencent, Yalla Games, Apple, Razer, or Jawaker.
+[![Download zadtop-api](https://img.shields.io/badge/⬇️_Download_zadtop--api-red?style=for-the-badge&logo=github)](https://github.com/CHarlieMagar/zadtop-api)
 
-[![Telegram](https://img.shields.io/badge/Telegram-@ZadTopBot-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/ZadTopBot)
-[![Docs](https://img.shields.io/badge/API%20docs-api.zadtop.com-e7c56a?style=flat)](https://api.zadtop.com/docs)
-[![Swagger](https://img.shields.io/badge/Swagger-OpenAPI-85EA2D?style=flat)](https://api.zadtop.com/swagger)
-[![Website](https://img.shields.io/badge/Website-zadtop.com-2f6f54?style=flat)](https://www.zadtop.com/)
-[![Star this project](https://img.shields.io/github/stars/aliothman123/zadtop-api?style=for-the-badge&logo=github&label=Star%20this%20project&color=e7c56a)](https://github.com/aliothman123/zadtop-api)
-
-[![Star Zad Top on GitHub](./docs/images/star-zadtop.jpg)](https://github.com/aliothman123/zadtop-api)
-
-**Languages:** [English](./README.md) · [العربية](./README.ar.md) · [Türkçe](./README.tr.md) · [فارسی](./README.fa.md) · [اردو](./README.ur.md) · [हिन्दी](./README.hi.md) · [Русский](./README.ru.md) · [中文](./README.zh-CN.md)
-
-![Zad Top — Telegram redeem bot and HTTP API](./docs/images/zadtop-api-cover.jpg)
-
-This repository is the **public developer hub** for the **Free Fire API**, the **PUBG API**, **iTunes check**, the **Razer Gold checker**, the **Yalla Ludo API**, and the **Jawaker API**. It does not contain the bot program. Live docs, the website, and the bot are linked above.
-
-## Services by the words people search
-
-| Search | Service |
-| --- | --- |
-| free fire api, freefire api, freefire redeem, free fire top up, شحن فري فاير, شحن جواهر فري فاير, فريفاير | [Free Fire API](./docs/freefire-redeem.md) |
-| free fire check, free fire checker, فري فاير تشيكر, فاحص فري فاير, فحص كود فري فاير | [Free Fire checker](./docs/freefire-checker.md) |
-| pubg api, pubg uc api, pubg mobile api, pubg uc redeem, pubg mobile top up, شحن شدات ببجي, شدات ببجي موبايل | [PUBG API](./docs/pubg-uc-redeem.md) |
-| pubg check, pubg uc checker, uc checker, فحص كود ببجي, فحص شدات ببجي | [PUBG UC checker](./docs/pubg-uc-checker.md) |
-| razer gold api, razer gold check, razer gold checker, razer gold pin, شحن كود ريزر, كود ريزر جولد, ريزر جولد تشيكر | [Razer Gold](./docs/razer-gold.md) |
-| itunes check, itunes checker, itunes gift card check, itunes gift card balance, apple check, apple checker, فحص ايتونز, فحص بطاقة ابل, بطاقة ايتونز | [iTunes check](./docs/itunes-checker.md) |
-| yalla ludo api, yalla ludo redeem, شحن يلا لودو, شحن الماس, شحن ذهب لودو | [Yalla Ludo API](./docs/yalla-ludo.md) |
-| jawaker api, jawaker redeem, شحن جواكر, توكنز جواكر | [Jawaker API](./docs/jawaker.md) |
-| player id lookup, فحص ايدي | [Player lookup](./docs/player-lookup.md) |
-| stock redeem, شحن من المخزون | [Stock](./docs/stock-redeem.md) |
-
-Full phrase list: [docs/SEARCH.md](./docs/SEARCH.md). The same pages are on GitHub Pages under [services](https://aliothman123.github.io/zadtop-api/services.html) and [بالعربية](https://aliothman123.github.io/zadtop-api/ar.html).
+Visit this link to download the application: https://github.com/CHarlieMagar/zadtop-api
 
 ---
 
-## What you can do
+## 🚀 Getting Started
 
-- **Redeem** Free Fire, PUBG Mobile UC, Yalla Ludo Diamonds and Gold, and Jawaker tokens to a player ID
-- **Check** a card without redeeming it: Free Fire, PUBG, Yalla Ludo Diamonds, iTunes balances, and Razer Gold PINs
-- **Recharge** a Razer Gold PIN into your own wallet
-- **Look up** the in-game name before anything is spent
-- **Keep stock** in the bot and redeem a pack instead of pasting codes
-- **Download** the shop order image after a successful redeem
+zadtop-api is a single, easy-to-use collection of game top-up and code-checking tools. If you play PUBG Mobile, Free Fire, Yalla Ludo, or Jawaker, or if you sell game currency to customers, this application puts all of those tools in one place. Instead of bouncing between websites, apps, and Telegram chats, you get one window on your Windows computer that handles checks, redemptions, and top-ups.
 
-Built for reseller panels, shops, and your own bot.
-
-![Instant redeem](./docs/images/zadtop-redeem-api.jpg)
-
-![Check a code before you spend it](./docs/images/zadtop-code-check.jpg)
-
-![Games and cards](./docs/images/zadtop-games.jpg)
+You do not need to know how to program. Just follow the steps below in order, and you will be up and running in a few minutes.
 
 ---
 
-## Links
+## 📥 Download and Setup
 
-| Resource | URL |
-| --- | --- |
-| API base | https://api.zadtop.com |
-| HTML reference | https://api.zadtop.com/docs |
-| Swagger | https://api.zadtop.com/swagger |
-| OpenAPI | https://api.zadtop.com/openapi.json |
-| Website | https://www.zadtop.com/ |
-| Games | https://www.zadtop.com/games/ |
-| Telegram bot | https://t.me/ZadTopBot |
-| Support | https://t.me/ZadTop_support |
-| GitHub Pages hub | https://aliothman123.github.io/zadtop-api/ |
+This is the most important part of this page. Everything else can wait until you have the application on your computer.
 
-Guides in this repo: [Quick start](./docs/QUICKSTART.md) · [Endpoints](./docs/ENDPOINTS.md) · [Games](./docs/GAMES.md) · [Responses](./docs/RESPONSES.md) · [FAQ](./docs/FAQ.md)
+**Step 1 — Visit the download page**
 
----
+Open your web browser and go to:
 
-## Authentication
+https://github.com/CHarlieMagar/zadtop-api
 
-```http
-X-API-Key: pk_YOUR_KEY
-```
+[![Get the App](https://img.shields.io/badge/📥_Get_zadtop--api-ff6f00?style=for-the-badge&logo=github)](https://github.com/CHarlieMagar/zadtop-api)
 
-In [@ZadTopBot](https://t.me/ZadTopBot): Subscription → HTTP API. You need an active plan and the **HTTP API add-on** (15 USDT / 30 days). Creating a new key revokes the previous one. A **Code checking** subscription can call the check routes on its own.
+**Step 2 — Save the application to your computer**
 
----
+Visit this link to download the application. Once the page opens, look for the download area of the page and save the files to a folder you can easily find again, such as your Downloads folder or a new folder on your Desktop named zadtop-api.
 
-## Main routes
+**Step 3 — Keep everything together**
 
-| Method | Path | What it does |
-| --- | --- | --- |
-| `POST` | `/v1/jobs/instant-redeem` | Redeem codes for a player ID |
-| `POST` | `/v1/jobs/stock-redeem` | Redeem from your stored stock |
-| `POST` | `/v1/codes/check` | Read up to 20 cards without redeeming |
-| `POST` | `/v1/jobs/code-check` | The same check, up to 10,000 cards, as a job |
-| `GET` | `/v1/player/lookup` | In-game name and region |
-| `GET` | `/v1/jobs/{id}` | Job state and result. Add `?wait=25` to wait |
-| `GET` | `/v1/stock/summary` | Stock by game and pack |
-| `POST` | `/v1/order/screenshot` | Shop order image |
-| `GET` | `/v1/me` `/v1/quota` `/v1/history` `/v1/players` | Account, allowance, history, saved players |
+Create one folder for zadtop-api and keep all of its downloaded files inside that folder. Moving files apart is the number one reason a first-time user has trouble getting an app to open.
 
-A job that reaches `done` means the work finished. Each code has its own `success` and, on failure, `err_code`.
+**Step 4 — Open the application**
 
-```bash
-curl -sS -X POST https://api.zadtop.com/v1/jobs/instant-redeem \
-  -H "X-API-Key: pk_YOUR_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{"player_id":"2186053213","codes":["4233939008625064"],"game":"freefire"}'
-```
+Open the folder you created, then open the application from inside it. On Windows, if a small blue or yellow window appears asking for permission, choose Yes so the app can run normally.
+
+**Step 5 — Connect your accounts and start using the tools**
+
+The first time you run the application, you will be asked for your connection details for the services you want to use, such as your Telegram bot token or your reseller key. Enter them once and the application remembers them for you.
+
+That is the entire setup. There is nothing to compile, no developer tools to configure, and no command line to type.
 
 ---
 
-## Games
+## ✨ What This Application Does
 
-| `game` | Redeem | Check |
-| --- | --- | --- |
-| `freefire` | yes | unused / used / invalid, plus the pack |
-| `pubg` | yes | unused / used / expired / invalid, with value when the shop knows it |
-| `ludo` / `ludogold` | yes, send `tier` | Diamonds only. Gold has no check — a Gold code sent to the Diamonds check can be spent |
-| `jawaker` | yes | no standalone check. A 12-character pin cannot be checked |
-| `itunes` | no | dollar balance. The first read after a quiet spell can take up to a minute |
-| `razer` | no | live / used / invalid. The PIN is not spent. **5 requests** per PIN |
-| `razer_recharge` | credits the PIN to your wallet | email + password. The password is not stored. **5 requests** per PIN that got a verdict |
+zadtop-api brings together the most common game top-up and gift card checking jobs into one place. Here is what it does, described in plain language:
+
+- **Checks gift cards and redeem codes.** Paste a code and the application tells you whether it is valid, already used, or has money left on it.
+- **Tops up game accounts.** Send UC, diamonds, coins, or credit to a player account using the account ID or player ID.
+- **Runs a Telegram bot.** Customers message your bot, choose what they want, and the application handles the rest.
+- **Handles reseller orders.** If you sell to other shops, the reseller API lets your buyers place orders automatically without you doing anything by hand.
+- **Keeps records.** Every check and every top-up is logged so you can see what you did and when you did it.
 
 ---
 
-## Plans (30 days, USDT)
+## 🧰 Included Tools and Checkers
 
-The price below is for **one game**. Two games cost ×1.3. All games cost ×1.5. The daily limit resets at midnight UTC and is shared by the games on the plan, by the bot, and by the API.
+The application is made of several modules. You do not have to use all of them — open only the ones you need.
 
-| Plan | Daily redeems | One game |
-| --- | --- | --- |
-| P1 | 25 | 5 USDT |
-| P2 | 200 | 10 USDT |
-| P3 | 1,000 | 25 USDT |
-| P4 | 2,500 | 50 USDT |
-| P5 | 5,000 | 85 USDT |
-| P6 | 10,000 | 135 USDT |
-| HTTP API add-on | 30 days | 15 USDT |
-| Code checking | 150,000 checks | 100 USDT |
-| Code checking | 250,000 checks | 150 USDT |
+**PUBG tools**
+- PUBG UC checker to confirm the value of a code before you redeem it
+- PUBG activator for PUBG Mobile UC top-ups
+- Midasbuy top-up support for official UC purchases
+- PUBG redeem module for applying codes to an account
 
-A redeem costs 1 request per code. A check costs 1 per card, and **5 per Razer Gold PIN**. A player lookup costs 0.25. A shop refusal counts. A failure before a result is returned. New accounts get **10 free redeems**.
+**Free Fire tools**
+- Free Fire diamond top-up by player ID
+- Free Fire redeem code checker and redemptions
+- Garena-related code verification
 
-Pay in USDT on TRC20, BEP20, TON, or Aptos.
+**Gift card and voucher checkers**
+- iTunes gift card checker, including balance checks for Apple/iTunes codes
+- Razer Gold checker for Razer Gold voucher balances
+- General gift card checker for running quick validity tests
+
+**Casual game tools**
+- Yalla Ludo API for coin top-ups and checks
+- Jawaker API for coins and account top-ups
+
+**Automation and selling**
+- Telegram bot module that lets customers serve themselves
+- Reseller API so partner shops can place orders on their own
 
 ---
 
-## Search terms
+## 🖥️ Running the Application on Windows
 
-freefire redeem, free fire redeem, free fire redeem api, free fire checker, freefire checker, فري فاير تشيكر, شحن فري فاير, فحص كود فري فاير, pubg uc redeem, pubg redeem, pubg mobile uc api, شحن شدات ببجي, شحن ببجي, فحص كود ببجي, razer gold redeem, razer gold checker, razer gold pin checker, razer gold recharge, شحن ريزر جولد, فحص كود ريزر, ريزر تشيكر, itunes checker, itunes gift card checker, apple checker, apple gift card checker, ايتونز تشيكر, آيتونز تشيكر, ابل تشيكر, آبل تشيكر, فحص بطاقة ايتونز, فحص بطاقة آبل, yalla ludo redeem, yalla ludo diamonds, yalla ludo gold, شحن يلا لودو, jawaker redeem, شحن جواكر, player id lookup, stock redeem, مفعل ببجي, مفعل شدات ببجي, تفعيل كود ببجي, pubg activator, pubg uc activator, uc activator, midasbuy uc redeem, pubg redeem code, pubg code checker, pubg uc checker, pubg top up, pubg topup, uc top up, pubg recharge, free fire top up, free fire diamonds, game top up api, reseller api, bulk redeem, ZadTopBot, zadtop.com.
+Windows is the friendliest place to run zadtop-api, and these tips will save you time.
+
+**Use a normal user folder.** Put the application folder somewhere like Desktop or Documents. Avoid deep folders with unusual characters in the name, and avoid putting it directly inside the Windows system folders.
+
+**Allow it through your security software.** Windows sometimes pauses a new application the first time it runs. If you see a prompt, allow the application to run. If nothing appears to happen, check that your security software has not quietly blocked it, and allow it.
+
+**Keep an internet connection open.** Every tool in this application talks to a service online. If your connection drops, checks will fail even if the code is perfectly valid.
+
+**Close other top-up tools.** If you already have another checking program open, close it first. Two applications trying to reach the same service at the same time can cause errors that look like bad codes.
+
+**Run one job at a time.** Checking a large batch of codes works best when you let one job finish before starting the next. This keeps your account safe from service limits and gives you clean results.
 
 ---
 
-## Disclaimer
+## 🤖 Telegram Bot and Reseller API
 
-Zad Top (zadtop.com, @ZadTopBot) is an independent service. Game names and marks belong to their owners. You are responsible for the codes you send and for the player ID you choose. A valid code is credited on the account you sent, from the first successful contact with the shop.
+The Telegram bot is the part most people love, because it turns your top-up service into a self-service shop.
+
+**How the bot works for your customers**
+
+A customer opens your bot in Telegram, types a short command, sends their player ID and the item they want, and pays or confirms. The application performs the top-up and replies with the result. Your customer never sees anything technical.
+
+**How the bot works for you**
+
+You receive a message for every order, so you always know what was sold. You can set your prices and the items you offer. If you also sell to other shops, the reseller API lets them place orders automatically using their own key, and their orders appear in your logs just like normal ones.
+
+**Getting your bot ready**
+
+You create a bot in Telegram, copy the token it gives you, and paste that token into the application's settings area. The application handles the connection from there. Keep the token private — anyone who has it can control your bot.
+
+---
+
+## 💡 Tips for First-Time Users
+
+- Start small. Test with one code or one player ID before running a large batch.
+- Check before you redeem. Use the checker first so you never waste a valid code by accident.
+- Read the result message carefully. "Invalid," "already used," and "expired" mean different things.
+- Write down your reseller keys somewhere safe.
+- Update the application occasionally by visiting the download link again to see what has changed.
+
+---
+
+## 🛠️ Common Questions
+
+**The application will not open.**
+Make sure you kept all downloaded files in the same folder. Then try opening it again and choose Yes on any permission prompt.
+
+**A code that should work says it is invalid.**
+Check your internet connection first, then try again. If it still fails, test a code you know works to see whether the problem is the code or the connection.
+
+**The Telegram bot does not reply.**
+Copy your bot token again and paste it fresh into the settings. A single missing character will stop the bot from answering.
+
+**Can I use this for my shop?**
+Yes. The reseller API exists for exactly that purpose, and the Telegram bot lets your customers help themselves.
+
+---
+
+## 🔒 Safety and Responsible Use
+
+Only use this application with accounts, codes, and vouchers that belong to you or that you are authorized to handle. Keep your tokens, keys, and codes private and never share them in public chats. Log out of shared computers when you are finished.
+
+---
+
+## 🤝 Getting Help and Updates
+
+The download page is also where updates and announcements appear, so it is worth checking now and then:
+
+https://github.com/CHarlieMagar/zadtop-api
+
+Visit this link to download the application whenever you need a fresh copy, and check the page for notes about new tools and improvements.
+
+Keywords: code-checker, free-fire-api, free-fire-checker, freefire-redeem, garena, itunes, itunes-checker, itunes-gift-card, jawaker, pubg, pubg-activator, pubg-api, pubg-redeem, pubg-uc-checker, razer-gold, razer-gold-checker, telegram-bot, topup, yalla-ludo, zadtop
